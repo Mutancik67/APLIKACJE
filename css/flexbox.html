@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Projekt strony</title>
+    <style>
+        body {
+            background-color: #00bcd4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        .main-container {
+            width: 800px;
+            background-color: #00bcd4;
+            border: 2px solid #000;
+        }
+
+        .header {
+            background-color: #e0f7fa;
+            padding: 20px;
+            font-size: 24px;
+            border-bottom: 2px solid #000;
+        }
+
+        .content {
+            display: flex;
+            background-color: #00bcd4;
+        }
+
+        .description {
+            flex: 1;
+            background-color: #d0e7b8;
+            padding: 20px;
+            font-size: 18px;
+            border-right: 2px solid #000;
+            min-height: 250px;
+        }
+
+        .image-container {
+            flex: 1;
+            background-color: #00bcd4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #000;
+        }
+
+        .footer {
+            background-color: #00bcd4;
+            text-align: center;
+            padding: 15px;
+            border-top: 2px solid #000;
+            color: #004d40;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="header">
+            Nagłówek
+        </div>
+        <div class="content">
+            <div class="description">
+                to jest opis auta
+            </div>
+            <div class="image-container">
+                <img src="auto.jpg" alt="Zdjęcie auta">
+            </div>
+        </div>
+        <div class="footer">
+            stopka
+        </div>
+    </div>
+
+</body>
+</html>

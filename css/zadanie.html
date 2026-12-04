@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Serwis konfiguracji samochodów</title>
+
+    <style>
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+        }
+
+        .main-container {
+            width: 900px;
+            height: 545px;
+            background-color: lightgreen;
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+
+        .header {
+            background-color: darkgreen;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+      
+        .menu {
+            display: flex;
+            background-color: forestgreen;
+            color: white;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .menu div {
+            width: 33.33%;
+            padding: 15px;
+        }
+
+        .content {
+            display: flex;
+            height: 395px;
+            background-color: lightgreen;
+        }
+
+        .samochody {
+            width: 33.33%;
+            padding: 5px;
+        }
+
+        .konfigurator {
+            width: 33.33%;
+            padding: 5px;
+            text-align: center;
+            overflow: auto;
+        }
+
+        .kontakt {
+            width: 33.33%;
+            padding: 20px;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+
+        td, th {
+            border: 1px solid green;
+            text-align: center;
+            padding: 2px;
+        }
+
+        
+        .konfigurator img {
+            width: 95%;
+            height: 145px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+
+       
+        .footer {
+            background-color: darkgreen;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 12px;
+        }
+
+        .kontakt img {
+            width: 150px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <div class="header">
+        Serwis konfiguracji samochodów
+    </div>
+
+    <div class="menu">
+        <div>Samochody</div>
+        <div>Konfigurator</div>
+        <div>Kontakt</div>
+    </div>
+
+    <div class="content">
+
+        <!-- KOLUMNA SAMOCHODY -->
+        <div class="samochody">
+            <table>
+                <tr>
+                    <td>BM</td>
+                    <td>alfa</td>
+                    <td>zielony</td>
+                    <td>70000</td>
+                </tr>
+                <tr>
+                    <td>BM</td>
+                    <td>alfa</td>
+                    <td>czarny</td>
+                    <td>73000</td>
+                </tr>
+                <tr>
+                    <td>BM</td>
+                    <td>alfa</td>
+                    <td>czarny</td>
+                    <td>70000</td>
+                </tr>
+                <tr>
+                    <td>BM</td>
+                    <td>alfa</td>
+                    <td>zielony metalik</td>
+                    <td>73000</td>
+                </tr>
+                <tr>
+                    <td>BM</td>
+                    <td>alfa</td>
+                    <td>czerwony metalik</td>
+                    <td>72000</td>
+                </tr>
+                <tr>
+                    <td>BM</td>
+                    <td>alfa</td>
+                    <td>czarny metalik</td>
+                    <td>71000</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- KOLUMNA KONFIGURATOR -->
+        <div class="konfigurator">
+
+            <table>
+                <tr>
+                    <th>Konfiguracja</th>
+                    <th>Cena</th>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <img src="a1.jpg" alt="Niebieski samochód">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Marka</td>
+                    <td>BM</td>
+                </tr>
+                <tr>
+                    <td>Model</td>
+                    <td>beta</td>
+                </tr>
+                <tr>
+                    <td colspan="2">80000</td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td colspan="2">
+                        <img src="a2.jpg" alt="Biały samochód">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Marka</td>
+                    <td>AM</td>
+                </tr>
+                <tr>
+                    <td>Model</td>
+                    <td>gamma</td>
+                </tr>
+                <tr>
+                    <td colspan="2">90000</td>
+                </tr>
+            </table>
+
+        </div>
+        <div class="kontakt">
+            <b>111 222 444</b>
+            <br>
+            <img src="a3.png" alt="Czerwony samochód">
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Stronę wykonał: Przemysław Lalik
+    </div>
+
+</div>
+
+</body>
+</html>
